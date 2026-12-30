@@ -13,7 +13,7 @@
 # you will see them accessed via {{ site.title }}, {{ site.github_repo }}, and so on.
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
-title: EE 120 Fall 2026
+title: EE 120 Spring 2027
 description: Signals and Systems at UC Berkeley
 baseurl: # '/~ee120/sp23' # (temporary) the subpath of your site, e.g. /blog
 url: https://ee120-course-staff.github.io # https://inst.eecs.berkeley.edu
@@ -28,12 +28,12 @@ permalink: pretty
 aux_links:
   Dark Mode:
     - '#'
-  Lecture Recording Playlist:
-    - 'https://www.youtube.com/playlist?list=PLOT-ZDltUafE'
+  # Lecture Recording Playlist:
+  #   - ''
   # Self-Grade Form:
   #   - 'https://ee120-course-staff.github.io/selfgrade-form/'
-  Discussion Attendance Form:
-    - 'https://docs.google.com/forms/d/e/1FAIpQLSfsSfZU8BuEqWjuCemD0GDGWU2SW2c5MlsEHsHR_vZ37wRxTw/viewform'
+  # Discussion Attendance Form:
+  #   - ''
 footer_content:
 
 # Collections for website data
