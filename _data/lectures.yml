@@ -182,8 +182,8 @@ lectures:
     nonumber: True
 
   # Week 17 (Finals Week)
-  - # Mon 5/10 - Wed 5/12
-    title: "Final Exam Week"
-    rowspan: 2
+  - # Tue 5/11 (Exam Group 5)
+    title: "Final Exam"
+    topic: "8:00 AM - 11:00 AM"
     nonumber: True
     isExam: True
