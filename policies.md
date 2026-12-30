@@ -77,9 +77,9 @@ To contact professors and head TAs directly, please send an email to [ee120-staf
 
 ## Lecture
 
-**Time**: Mon/Wed 2 PM - 4 PM
+**Time**: Mon/Wed 1 PM - 3 PM
 
-**Location**: Lewis 100
+**Location**: Gateway 1220
 
 **Recordings**: Lecture recordings will be posted to the Media Gallery on bCourses. However, we reserve the right to withold recordings if attendance drops too low.
 
@@ -99,9 +99,13 @@ Discussion worksheets will be posted on bCourses by Friday morning.
 We will post the worksheet to bCourses and Ed on Friday mornings. -->
 
 ### Times and Locations
+TBD
+
+<!-- Fall 2026 sections:
 * Friday 11 AM - 12 PM:     Wheeler 130         - taught by Melodie Ebrahimi
 * Friday 12 PM - 1 PM:      Dwinelle 182        - taught by Roman Silivra 
 * Friday 1 PM - 2 PM:       Social Sciences 140 - taught by Ethan Lau
+-->
 
 
 ### Attendance
@@ -136,7 +140,7 @@ You will submit your work through **Gradescope** (use bCourse navigation to acce
 2. Write your solutions on this PDF file using a tablet device. Then upload a PDF file.
 3. Use your own sheets of paper, but demarcate clearly the space for each problem, part, and subpart. You must not exceed the amount of space allotted in this official problem set document. Then upload a PDF file.
 
-**The first problem set will be shorter and have a shorter turnaround time: it will be released on Wednesday Aug 26th and will be due on Friday Aug 28th at 11:59pm, with grace period until Sunday Aug 30th at 11:59pm.**
+<!-- **The first problem set will be shorter and have a shorter turnaround time: release and due dates TBD.** -->
 
 
 ### Lab Logistics
@@ -219,7 +223,9 @@ The purpose of the self-grade assignments strategy is to encourage you to look o
 
 ## Exams
 
-Dates and Exams TBD
+* **Midterm 1**: Wednesday, March 3, 7:00 PM - 9:00 PM (Latimer 120 and Moffitt 101)
+* **Midterm 2**: Wednesday, April 7, 7:00 PM - 9:00 PM (Latimer 120 and VLSB 2060)
+* **Final Exam**: Tuesday, May 11, 8:00 AM - 11:00 AM (location TBD)
 
 You will be allowed one handwritten, double-sided cheatsheet for MT1, two for MT2, and three for the final. You may print a cheatsheet if it is handwritten on a tablet.
 
@@ -233,9 +239,12 @@ You will be eligible for the clobber policy if you complete both of the clobber 
 
 ## Office Hours
 
-Office hours are offered at the following times, in Cory 299:
+Office hours times and locations are TBD.
+
+<!-- Fall 2026 office hours (Cory 299):
 * Wednesdays from 5:00 PM - 6:30 PM
 * Thursdays  from 4:00 PM - 5:00 PM
+-->
 
 
 ## Grading

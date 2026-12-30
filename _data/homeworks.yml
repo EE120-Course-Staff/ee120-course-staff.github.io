@@ -75,3 +75,4 @@ homeworks:
     nonumber: True
   - # Week 17 -- Finals Week
     nonumber: True
+    rowspan: 1
