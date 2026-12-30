@@ -70,6 +70,13 @@ div.highlight {
   margin: 6px 0px;
 }
 
+mark {
+  background-color: rgba(255, 224, 102, 0.35);
+  color: inherit;
+  padding: 0.05em 0.25em;
+  border-radius: 3px;
+}
+
 // End EE 120
 
 // Overrides
