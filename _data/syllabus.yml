@@ -5,8 +5,8 @@
 # The first and last day of class, respectively.
 # Due to time zone issues, these might not show up exactly on the calendar,
 # so some fiddling is necessary.
-start_date: 2026-08-26
-end_date: 2026-12-18
+start_date: 2027-01-20
+end_date: 2027-05-14
 
 # Any other days you want to appear on the calendar (e.g. for one-time events
 # like exams or bonus lectures) can be listed here.
@@ -60,7 +60,7 @@ default_discussion_rowspan: '2'
 default_homework_rowspan: '2'
 # lab rowspans are too variable, so we just set the default to 1 and
 # never use the default (always manually specifying the rowspan).
-default_lab_rowspan: '4'
+default_lab_rowspan: '2'
 
 
 #######################################################

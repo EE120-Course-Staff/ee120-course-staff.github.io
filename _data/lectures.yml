@@ -4,238 +4,186 @@ lectures:
   #   edThread: link to the ed thread
   #   slides: link to the slides
   #   reading: Name of textbook and chapters to read
-  - # Wed 8/26
-    topic: Introduction
-    edThread: 
-    reading: Oppenheim 1.1, 1.4.1, 1.6.5-6, 2.1.1
-    slides: 
-  - # Mon 8/31
-    topic: LTI, DT Impulse Response, DT convolution
-    edThread: 
-    reading: Oppenheim 1.6.5-6, 2.1, 2.3.1
-    slides: 
-  - # Wed 9/02
-    topic: DT Convolution, DT Frequency Response
-    edThread: 
-    reading: Oppenheim 2.1.2, 3.2, Hsu 6.5
-    slides: 
-  - # Mon 9/7
-    topic: Labor Day
-    edThread: 
-    reading: 
-    slides: 
+
+  # Week 1 (Mon 1/18 is MLK Jr. Holiday; instruction begins Tue 1/19)
+  - # Wed 1/20
+    topic: "Course introduction, DT/CT signals, DT LTI"
+    reading: "Oppenheim 1.1, 1.4.1, 1.6.5-6, 2.1.1"
+    edThread:
+    slides:
+
+  # Week 2
+  - # Mon 1/25
+    topic: "DT LCCDE, DT impulse response, DT convolution"
+    reading: "Oppenheim 1.6.5-6, 2.1, 2.3.1-3"
+    edThread:
+    slides:
+  - # Wed 1/27
+    topic: "DT convolution, DAGs, DT frequency response"
+    reading: "Oppenheim 2.1.2, 2.4.3, 3.2, Hsu 6.5"
+    edThread:
+    slides:
+
+  # Week 3
+  - # Mon 2/1
+    topic: "Complex exponentials, frequency, periodicity"
+    reading: "Oppenheim 1.2.2, 3.2, Hsu 6.5"
+    edThread:
+    slides:
+  - # Wed 2/3
+    topic: "Eigenfunction property, DT frequency response, Bode plots"
+    reading: "Oppenheim 2.1.2, 3.2, 6.2, Hsu 6.5"
+    edThread:
+    slides:
+
+  # Week 4
+  - # Mon 2/8
+    topic: "Graphical analysis, DT BIBO stability, DT causality"
+    reading: "Oppenheim 1.6.3-4, 2.3.6-7"
+    edThread:
+    slides:
+  - # Wed 2/10
+    topic: "DT LCCDE, DT state space, internal stability"
+    reading: "Oppenheim 2.4.2, Hsu 7.1-3, 7.5"
+    edThread:
+    slides:
+
+  # Week 5
+  - # Mon 2/15
+    title: "No Lecture (Presidents' Day)"
     nonumber: True
-  - # Mon 9/9
-    topic: DT Frequency Response, Eigenfunction Property
-    edThread: 
-    reading: Oppenheim 2.1.2, 3.2, Hsu 6.5
-    slides: 
-  - title: "Midterm 1 Review"
+  - # Wed 2/17
+    topic: "CT systems, Dirac delta, CT convolution, CT frequency response, CT BIBO stability"
+    reading: "Oppenheim 1.4.2, 2.2.1-2, 2.3.6-7, Hsu 2.1-4"
+    edThread:
+    slides:
+
+  # Week 6
+  - # Mon 2/22
+    topic: "RC circuits, phase response, IAG, CT state space"
+    reading: "Oppenheim 2.4.1, 2.4.3, 3.10, 4.7, Hsu 7.1-3, 7.5"
+    edThread:
+    slides:
+  - # Wed 2/24
+    topic: "CT LCCDE, LTI interconnections, Feedback"
+    reading: "Oppenheim 2.3.1-3, 2.4.1, 11.0-1, Hsu 7.4, 7.6"
+    edThread:
+    slides:
+
+  # Week 7
+  - # Mon 3/1
+    topic: "Feedback, Hilbert spaces"
+    reading: "Oppenheim 11.0-1, 3.0-2"
+    edThread:
+    slides:
+  - # Wed 3/3 (covers first 10 lectures)
+    title: "Midterm 1"
+    topic: "7:00 PM - 9:00 PM"
     nonumber: True
     isExam: True
 
-    ##UPDATED on 9/30
-  - # Wed 9/16
-     topic: BIBO Stability of DT-LTI Systems, Triangle Inequality, Causality
-     edThread: 
-     reading: Oppenheim 2.3.6, 2.3.7
-     slides: 
-  - # - # Mon 9/21
-    topic: No Lecture
-    edThread: 
-    reading: 
-    slides: 
-    nonumber: True
-  - # - # Wed 9/23
-     topic:  Causality DT-LTI Systems, Memoryless Systems, Dirac Delta, CT-LTI Impulse Response
-     edThread: 
-     reading: Oppenheim 2.3.6, 2.3.4, 2.2.1, 2.2.2
-     slides: 
-  - # - # Mon 9/28
-     topic:  CT-LTI Systems Continued, Convolution Integral, CT-LTI Frequency Response, RC Circuit Example, Impulse Response, Frequency Response
-     edThread: 
-     reading: Oppenheim 2.2.1, 2.2.2
-     slides:
-  - # - # Wed 9/30
-     topic: RC Circuit Continued, Impulse Response Brute Force, Phase Response, CT Causality, BIBO Stability, State-Space
-     edThread: 
-     reading: Oppenheim 2.4.1, 2.4.3
-     slides:   
-  - # Wed 
-     topic:  DT State Space
-     edThread: 
-     reading: Hsu 7.1-3, 7.5
-     slides: 
-  - # Wed 
-     topic:  IAG, CT State Space, Mass-Spring, Dampening
-     edThread: 
-     reading: Hsu 7.1-3, 7.5, Oppenheim 1.6.3-4, 4.7, 2.4.1, 2.4.3, 3.10
-     slides: 
-  - # Wed 
-     topic:  More CT State Space, Interconnections of LTI Systems, Feedback
-     edThread: 
-     reading: Hsu 7.1-3, 7.5, Oppenheim 1.6.3-4, 4.7, 2.4.1, 2.4.3, 3.10
-     slides: 
-  - # Wed 
-     topic:  More Feedback, Intro to Fourier with 2-periodic DTFS
-     edThread: 
-     reading: Oppenheim 11.0-1, 3.0-2, 3.6
-     slides: 
-  - # Wed 
-     topic: DTFS
-     edThread: 
-     reading: Oppenheim 11.0-1, 3.0-2, 3.6
-     slides: 
-  - # Wed 
-     topic: DTFS, CTFS
-     edThread: 
-     reading: Oppenheim 11.0-1, 3.0-2, 3.6-7, 3.3-5
-     slides: 
+  # Week 8
+  - # Mon 3/8
+    topic: "DTFS, DFT"
+    reading: "Oppenheim 3.0-2, 3.6-7"
+    edThread:
+    slides:
+  - # Wed 3/10
+    topic: "DFT, FFT"
+    reading: "Oppenheim 3.6-7"
+    edThread:
+    slides:
 
+  # Week 9
+  - # Mon 3/15
+    topic: "CTFS"
+    reading: "Oppenheim 3.3-5"
+    edThread:
+    slides:
+  - # Wed 3/17
+    topic: "DTFT"
+    reading: "Oppenheim 5.0-7"
+    edThread:
+    slides:
 
-  - # Mon 
-     topic: DTFT
-     edThread: 
-     reading: #Oppenheim 1.2.2, 3.2, 1.6.4, Hsu 6.5
-     slides: 
-  - # Wed 
-     topic: Midterm 2
-     edThread: 
-     reading: #Oppenheim 1.6.3-4, 2.4.2, 5.8
-     slides: 
-     nonumber: True
-  - # Mon 
-     topic:  DTFT
-     edThread: 
-     reading: #Hsu 7.1-3, 7.5
-     slides: 
-  - # Wed 
-     topic: CTFT
-     edThread: 
-     reading: #Hsu 7.1-3, 7.5
-     slides:
-  - # Mon 
-     topic: CTFT, Modulation
-     edThread: 
-     reading: #Hsu 7.1-3, 7.5, Oppenheim 1.4.2, 2.2, Hsu 2.1-4 
-     slides: 
-  - # Wed
-      topic: No Lecture
-      reading: 
-      slides:
-      nonumber: True 
-  - # Mon 11/16
-    topic: #More CT, CT Internal Stability
-    slides: #https://bcourses.berkeley.edu/courses/1553114/files/folder/Lecture%20Slides?preview=93995287
-  - # Wed 11/18
-    topic: #Intro to Fourier, DTFS
-    reading: #Oppenheim 11.0-1, 3.0-2, 3.6
-    slides: #https://bcourses.berkeley.edu/courses/1553114/files/folder/Lecture%20Slides?preview=94038517
-  - # Mon 11/23
-    topic: #DTFS, DFT
-    reading: #Oppenheim 3.0-2, 3.6-7
-    slides: #https://bcourses.berkeley.edu/courses/1553114/files/folder/Lecture%20Slides?preview=94062390
-  - # Wed 11/25
-    topic: No Lecture #FFT, CTFS
-    reading: #Oppenheim 3.3-5
-    slides: #https://bcourses.berkeley.edu/courses/1553114/files/folder/Lecture%20Slides?preview=94108499
-    nonumber:  True
-  - # Mon 11/30
-    topic: #DTFS, DFT
-    reading: #Oppenheim 3.0-2, 3.6-7
-    slides: #https://bcourses.berkeley.edu/courses/1553114/files/folder/Lecture%20Slides?preview=94062390
-  - # Wed 12/02
-    topic: #FFT, CTFS
-    reading: #Oppenheim 3.3-5
-    slides: #https://bcourses.berkeley.edu/courses/1553114/files/folder/Lecture%20Slides?preview=94108499
-  - # Mon 12/07
-    topic: No Lecture; RRR Week #DTFS, DFT
-    reading: #Oppenheim 3.0-2, 3.6-7
-    slides: #https://bcourses.berkeley.edu/courses/1553114/files/folder/Lecture%20Slides?preview=94062390
-    nonumber: True
-  - # Wed 12/09
-    topic: No Lecture; RRR Week #FFT, CTFS
-    reading: #Oppenheim 3.3-5
-    slides: #https://bcourses.berkeley.edu/courses/1553114/files/folder/Lecture%20Slides?preview=94108499
-    nonumber: True
-  - # Mon 12/14  
-    topic: No Lecture; Final Exam Week
-    reading: #Oppenheim 3.0-2, 3.6-7
-    slides: #https://bcourses.berkeley.edu/courses/1553114/files/folder/Lecture%20Slides?preview=94062390
-    nonumber: True
-  - # Wed 12/16
-    topic: No Lecture; Final Exam Week
-    reading: #Oppenheim 3.3-5
-    slides: #https://bcourses.berkeley.edu/courses/1553114/files/folder/Lecture%20Slides?preview=94108499
+  # Week 10
+  - # Mon 3/22 - Wed 3/24
+    title: "No Lecture (Spring Recess)"
+    rowspan: 2
     nonumber: True
 
-   
-  
-  
-  # - # Wed 3/11
-  #   topic: CTFS
-  #   reading: Oppenheim 3.3-5
-  # - # Mon 3/16
-  #   topic: DTFT
-  #   reading: Oppenheim 5.0-7
-  # - # Wed 3/18
-  #   topic: More DTFT
-  #   reading: Oppenheim 5.0-7
-  # - title: "Midterm 2"
-  #   nonumber: True
-  #   isExam: True
-  # - title: "No Lecture (Spring Break)"
-  #   rowspan: 2
-  #   nonumber: True
-  # - # Mon 3/30
-  #   topic: CTFT
-  # - # Wed 4/1
-  #   topic: Sampling
-  # - # Mon 4/6
-  #   topic: More Sampling, Aliasing
-  #   recording:
-  #   edThread:
-  #   reading:
-  # - # Wed 4/8
-  #   topic: Even More Sampling
-  #   recording:
-  #   edThread:
-  #   reading:
-  # - # Mon 4/13
-  #   topic: Z Transform
-  #   recording:
-  #   edThread:
-  #   reading:
-  # - # Wed 4/15
-  #   topic: Z and Laplace Transform 
-  #   recording:
-  #   edThread:
-  #   reading:
-  # - # Mon 4/20
-  #   topic: Z and Laplace Transform 
-  #   recording:
-  #   edThread:
-  #   reading:
-  # - # Wed 4/22
-  #   topic: Laplace Transform
-  #   recording:
-  #   edThread:
-  #   reading:
-  # - # Mon 4/27
-  #   topic: 2D Fourier Transforms, Imaging, Compressed Sensing
-  #   recording:
-  #   edThread:
-  #   reading:
-  #   slides: https://bcourses.berkeley.edu/courses/1553114/files/folder/Lecture%20Slides?preview=94508304
-  # - # Wed 4/29
-  #   topic: Fourier Optics, Computational Imaging
-  #   recording:
-  #   edThread:
-  #   reading:
-  #   slides: https://bcourses.berkeley.edu/courses/1553114/files/folder/Lecture%20Slides?preview=94525621
-  # - title: "RRR week"
-  #   rowspan: 2
-  #   nonumber: True
-  # - title: "Final exam"
-  #   nonumber: True
-  #   isExam: True
+  # Week 11
+  - # Mon 3/29
+    topic: "CTFT"
+    reading: "Oppenheim 4.0-6"
+    edThread:
+    slides:
+  - # Wed 3/31
+    topic: "CTFT, Modulation, Sampling"
+    reading: "Oppenheim 4.0-6, 7.0-4, 8.0-1, 8.2.1"
+    edThread:
+    slides:
+
+  # Week 12
+  - # Mon 4/5
+    topic: "Sampling, reconstruction, time-frequency uncertainty principle"
+    reading: "Oppenheim 7.0-4"
+    edThread:
+    slides:
+  - # Wed 4/7 (covers 8 lectures)
+    title: "Midterm 2"
+    topic: "7:00 PM - 9:00 PM"
+    nonumber: True
+    isExam: True
+
+  # Week 13
+  - # Mon 4/12
+    topic: "Oversampling, sub-sampling, aliasing, A/D conversion"
+    reading: "Oppenheim 7.3-6"
+    edThread:
+    slides:
+  - # Wed 4/14
+    topic: "Sampling, filter banks, wavelets"
+    reading: "Oppenheim 7.0-6"
+    edThread:
+    slides:
+
+  # Week 14
+  - # Mon 4/19
+    topic: "Z-Transform"
+    reading: "Oppenheim 10.0-4"
+    edThread:
+    slides:
+  - # Wed 4/21
+    topic: "Z-Transform"
+    reading: "Oppenheim 10.5-8"
+    edThread:
+    slides:
+
+  # Week 15
+  - # Mon 4/26
+    topic: "Laplace Transform"
+    reading: "Oppenheim 9.0-4"
+    edThread:
+    slides:
+  - # Wed 4/28
+    topic: "Laplace Transform"
+    reading: "Oppenheim 9.5-9"
+    edThread:
+    slides:
+
+  # Week 16 (RRR Week)
+  - # Mon 5/3
+    topic: "Applications and classes to take after 120"
+    edThread:
+    slides:
+  - # Wed 5/5
+    title: "No Lecture (RRR Week)"
+    nonumber: True
+
+  # Week 17 (Finals Week)
+  - # Mon 5/10 - Wed 5/12
+    title: "Final Exam Week"
+    rowspan: 2
+    nonumber: True
+    isExam: True
