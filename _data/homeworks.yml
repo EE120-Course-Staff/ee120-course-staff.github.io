@@ -12,62 +12,66 @@ homeworks:
   #   homework: link to the homework pdf
   #   solutions: link to the solutions pdf
   #   selfGrade: link to self grade form
-  - # Homework 1
-    due: Aug 28
-    homework: https://ee120-course-staff.github.io/assets/pdf/fa26-hw1.pdf
-    solutions: https://ee120-course-staff.github.io/assets/pdf/solutions/fa26-hw1-sols.pdf
+  - # Week 1 -- Homework 1
     rowspan: 1
-  - # Homework 2
-    due: Sep 04
-    homework: https://ee120-course-staff.github.io/assets/pdf/fa26-hw2.pdf
-    solutions: https://ee120-course-staff.github.io/assets/pdf/solutions/fa26-hw2-sols.pdf
-  - # Homework 3
-    due: Sep 11
-    homework: https://ee120-course-staff.github.io/assets/pdf/fa26-hw3.pdf
-    solutions: https://ee120-course-staff.github.io/assets/pdf/solutions/fa26-hw3-sols.pdf
-  - # Homework 4
-    due: Sep 18
-    homework: https://ee120-course-staff.github.io/assets/pdf/fa26-hw4.pdf
-    solutions: https://ee120-course-staff.github.io/assets/pdf/solutions/fa26-hw4-sols.pdf
-  #   rowspan: 3
-  - # Homework 5
-    due: Sep 25
-    homework: https://ee120-course-staff.github.io/assets/pdf/fa26-hw5.pdf
-    solutions: https://ee120-course-staff.github.io/assets/pdf/solutions/fa26-hw5-sols.pdf
-  - # Homework 6
-    rowspan: 4
-    due: Oct 9
-    homework: https://ee120-course-staff.github.io/assets/pdf/fa26-hw6.pdf
-    solutions: https://ee120-course-staff.github.io/assets/pdf/solutions/fa26-hw6-sols.pdf
-  - # Homework 7
-    due: Oct 16
-    homework: https://ee120-course-staff.github.io/assets/pdf/fa26-hw7.pdf
-    solutions: https://ee120-course-staff.github.io/assets/pdf/solutions/fa26-hw7-sols.pdf
-  - # Homework 8
-    due: Oct 23
-    homework: https://ee120-course-staff.github.io/assets/pdf/fa26-hw8.pdf
-    solutions: https://ee120-course-staff.github.io/assets/pdf/solutions/fa26-hw8-sols.pdf
-  - # Break 
+    due:
+    homework:
+    solutions:
+  - # Week 2 -- Homework 2
+    due:
+    homework:
+    solutions:
+  - # Week 3 -- Homework 3
+    due:
+    homework:
+    solutions:
+  - # Week 4 -- Homework 4
+    due:
+    homework:
+    solutions:
+  - # Week 5 -- Homework 5
+    due:
+    homework:
+    solutions:
+  - # Week 6 -- Homework 6
+    due:
+    homework:
+    solutions:
+  - # Week 7 -- Homework 7
+    due:
+    homework:
+    solutions:
+  - # Week 8 -- Homework 8
+    due:
+    homework:
+    solutions:
+  - # Week 9 -- Homework 9
+    due:
+    homework:
+    solutions:
+  - # Week 10 -- Spring Recess
     nonumber: True
-    rowspan: 2
-  - # Homework 9
-    due: Nov 9
-    homework: https://ee120-course-staff.github.io/assets/pdf/fa26-hw9.pdf
-    solutions: https://ee120-course-staff.github.io/assets/pdf/solutions/fa26-hw9-sols.pdf
-  #   rowspan: 7
-  - # Homework 10
-    due: Nov 13
-    homework: https://ee120-course-staff.github.io/assets/pdf/fa26-hw10.pdf
-  #   solutions: https://bcourses.berkeley.edu/courses/1553114/files/folder/Homework/HW10?preview=94362846
-  # - # Homework 11
-  #   due: Apr 17
-  #   homework: https://bcourses.berkeley.edu/courses/1553114/files/folder/Homework/HW11?preview=94362683
-  #   solutions: https://bcourses.berkeley.edu/courses/1553114/files/folder/Homework/HW11?preview=94425169
-  # - # Homework 12
-  #   due: Apr 24
-  #   homework: https://bcourses.berkeley.edu/courses/1553114/files/folder/Homework/HW12?preview=94427967
-  #   solutions: https://bcourses.berkeley.edu/courses/1553114/files/folder/Homework/HW12?preview=94503100
-  # - # Homework 13
-  #   due: May 1
-  #   homework: https://bcourses.berkeley.edu/courses/1553114/files/folder/Homework/HW13?preview=94503153
-  #   solutions:
+  - # Week 11 -- Homework 10
+    due:
+    homework:
+    solutions:
+  - # Week 12 -- Homework 11
+    due:
+    homework:
+    solutions:
+  - # Week 13 -- Homework 12
+    due:
+    homework:
+    solutions:
+  - # Week 14 -- Homework 13
+    due:
+    homework:
+    solutions:
+  - # Week 15 -- Homework 14
+    due:
+    homework:
+    solutions:
+  - # Week 16 -- RRR Week
+    nonumber: True
+  - # Week 17 -- Finals Week
+    nonumber: True

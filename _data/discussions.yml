@@ -7,56 +7,54 @@
 
 discussions:
   # - title: title of the discussion (Optional)
-  #   worksheet: link to the discusstion worksheet
+  #   worksheet: link to the discussion worksheet
   #   solutions: link to the discussion solutions link
   #   walkthrough: link to the walkthrough video
-  - # NO Disucussion 0
+  - # Week 1 -- No discussion
     nonumber: True
     rowspan: 1
-  - # Discussion 1 -- Friday Jan 23
-    worksheet: https://ee120-course-staff.github.io/assets/pdf/disc/ee120-fa26-disc1.pdf
-    solutions: https://ee120-course-staff.github.io/assets/pdf/disc/solutions/ee120-fa26-disc1-sols.pdf
-    # solutions: https://bcourses.berkeley.edu/courses/1553114/files/folder/Discussion/disc01?preview=93708875
-  - # Discussion 2 -- Friday Jan 30
-    worksheet: https://ee120-course-staff.github.io/assets/pdf/disc/ee120-fa26-disc2.pdf
-    solutions: https://ee120-course-staff.github.io/assets/pdf/disc/solutions/ee120-fa26-disc2-sols.pdf
-  - # Discussion 3 -- Friday Sep 18
-    worksheet: https://ee120-course-staff.github.io/assets/pdf/disc/ee120-fa26-disc3.pdf
-    solutions: https://ee120-course-staff.github.io/assets/pdf/disc/solutions/ee120-fa26-disc3-sols.pdf
-  - # Discussion 4 -- Friday Sep 25 (MT1 on Tuesday?)
-    worksheet: https://ee120-course-staff.github.io/assets/pdf/disc/ee120-fa26-disc4.pdf
-    solutions: https://ee120-course-staff.github.io/assets/pdf/disc/solutions/ee120-fa26-disc4-sols.pdf
-  #   rowspan: 3
-  - # Discussion 5 -- Friday Feb 20
-    worksheet: https://ee120-course-staff.github.io/assets/pdf/disc/ee120-fa26-disc5.pdf
-    solutions: https://ee120-course-staff.github.io/assets/pdf/disc/solutions/ee120-fa26-disc5-sols.pdf
-  - # Discussion 6 -- Friday Feb 27
-    worksheet: https://ee120-course-staff.github.io/assets/pdf/disc/ee120-fa26-disc6.pdf
-    solutions: https://ee120-course-staff.github.io/assets/pdf/disc/solutions/ee120-fa26-disc6-sols.pdf
-  - # Discussion 7 -- Friday Mar 6
-    worksheet: https://ee120-course-staff.github.io/assets/pdf/disc/ee120-fa26-disc7.pdf
-    solutions: https://ee120-course-staff.github.io/assets/pdf/disc/solutions/ee120-fa26-disc7-sols.pdf
-  - # Discussion 8 -- Friday Mar 13
-    worksheet: https://ee120-course-staff.github.io/assets/pdf/disc/ee120-fa26-disc8.pdf
-    solutions: https://ee120-course-staff.github.io/assets/pdf/disc/solutions/ee120-fa26-disc8-sols.pdf
-  - # Discussion 9 -- Friday Mar 20
-    worksheet: https://ee120-course-staff.github.io/assets/pdf/disc/ee120-fa26-disc9.pdf
-    solutions: https://ee120-course-staff.github.io/assets/pdf/disc/solutions/ee120-fa26-disc9-sols.pdf
-  # - # Spring break
-  #   rowspan: 2
-  #   nonumber: True
-  - # Discussion 10 -- Friday April 3
-    worksheet: https://ee120-course-staff.github.io/assets/pdf/disc/ee120-fa26-disc10.pdf
-    solutions: https://ee120-course-staff.github.io/assets/pdf/disc/solutions/ee120-fa26-disc10-sols.pdf
-  - # Discussion 11 -- Friday April 10
-    worksheet: https://ee120-course-staff.github.io/assets/pdf/disc/ee120-fa26-disc11.pdf
-    solutions: https://ee120-course-staff.github.io/assets/pdf/disc/solutions/ee120-fa26-disc11-sols.pdf
-  - # Discussion 12 -- Friday April 17
-    worksheet: https://ee120-course-staff.github.io/assets/pdf/disc/ee120-fa26-disc12.pdf
-    solutions: https://ee120-course-staff.github.io/assets/pdf/disc/solutions/ee120-fa26-disc12-sols.pdf
-  - # Discussion 13 -- Friday April 24
-    worksheet: https://ee120-course-staff.github.io/assets/pdf/disc/ee120-fa26-disc13.pdf
-    solutions: https://ee120-course-staff.github.io/assets/pdf/disc/solutions/ee120-fa26-disc13-sols.pdf
-  # - # Discussion 14 -- Friday May 1
-  #   worksheet: https://bcourses.berkeley.edu/courses/1553114/files/folder/Discussion/disc14?preview=94544996
-  #   solutions: https://bcourses.berkeley.edu/courses/1553114/files/folder/Discussion/disc14?preview=94587403
+  - # Week 2 -- Discussion 1 (Fri Jan 29)
+    worksheet:
+    solutions:
+  - # Week 3 -- Discussion 2 (Fri Feb 5)
+    worksheet:
+    solutions:
+  - # Week 4 -- Discussion 3 (Fri Feb 12)
+    worksheet:
+    solutions:
+  - # Week 5 -- Discussion 4 (Fri Feb 19)
+    worksheet:
+    solutions:
+  - # Week 6 -- Discussion 5 (Fri Feb 26)
+    worksheet:
+    solutions:
+  - # Week 7 -- Discussion 6 (Fri Mar 5)
+    worksheet:
+    solutions:
+  - # Week 8 -- Discussion 7 (Fri Mar 12)
+    worksheet:
+    solutions:
+  - # Week 9 -- Discussion 8 (Fri Mar 19)
+    worksheet:
+    solutions:
+  - # Week 10 -- Spring Recess
+    nonumber: True
+  - # Week 11 -- Discussion 9 (Fri Apr 2)
+    worksheet:
+    solutions:
+  - # Week 12 -- Discussion 10 (Fri Apr 9)
+    worksheet:
+    solutions:
+  - # Week 13 -- Discussion 11 (Fri Apr 16)
+    worksheet:
+    solutions:
+  - # Week 14 -- Discussion 12 (Fri Apr 23)
+    worksheet:
+    solutions:
+  - # Week 15 -- Discussion 13 (Fri Apr 30)
+    worksheet:
+    solutions:
+  - # Week 16 -- RRR Week
+    nonumber: True
+  - # Week 17 -- Finals Week
+    nonumber: True
